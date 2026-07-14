@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">"attendance_recorder"</string>
+    <string name="main_activity_title">"attendance_recorder"</string>
+</resources>
