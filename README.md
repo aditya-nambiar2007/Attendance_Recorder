@@ -1,6 +1,8 @@
-# Tauri + React
+# Attendance Recorder
 
-This template should help get you started developing with Tauri and React in Vite.
+This template should help get you started developing with Tauri and React in Vite.  
+This is for students to track attendance with the app.  
+Install from bin/  
 
 ## Recommended IDE Setup
 
